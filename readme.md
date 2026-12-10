@@ -59,6 +59,7 @@
 - [retromap.ru](http://retromap.ru/) - Retro maps, mostly of Russia `russian`.
 - [warfly.ru](http://warfly.ru/) -  WWII Aerial Photos and Maps `russian`.
 - [Old Maps Online](https://www.oldmapsonline.org) - Search engine for historical maps.
+- [Historic Aerial View](https://historicaerialview.com/) - Historic aerial photos from official archives (1924 onwards) with Landsat and Esri Wayback imagery, and curtain comparison between dates.
 
 ## Wars and weapons
 - [NUKEMAP](https://nuclearsecrecy.com/nukemap/) - Mapping mash-up that calculates the effects of the detonation of a nuclear bomb.
