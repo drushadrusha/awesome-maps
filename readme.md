@@ -30,6 +30,7 @@
 - [OpenSeaMap](http://map.openseamap.org) - Open nautical chart, part of OSM database.
 - [OpenNauticalChart](http://opennauticalchart.org) - Free nautical charts for sailing.
 - [Shipmap.org](https://www.shipmap.org) - Visualization of Global Cargo Ships.
+- [Ocean Depth Map](https://depth.hertzmc.com/) - Approximate sea depth under your GPS position or anywhere you tap, on a chart shaded by depth (GEBCO grid, NOAA survey depths in US coastal waters), not for navigation.
 
 ## Air
 
@@ -59,6 +60,7 @@
 - [retromap.ru](http://retromap.ru/) - Retro maps, mostly of Russia `russian`.
 - [warfly.ru](http://warfly.ru/) -  WWII Aerial Photos and Maps `russian`.
 - [Old Maps Online](https://www.oldmapsonline.org) - Search engine for historical maps.
+- [Historic Aerial View](https://historicaerialview.com/) - Historic aerial photos from official archives (1924 onwards) with Landsat and Esri Wayback imagery, and curtain comparison between dates.
 
 ## Wars and weapons
 - [NUKEMAP](https://nuclearsecrecy.com/nukemap/) - Mapping mash-up that calculates the effects of the detonation of a nuclear bomb.
@@ -100,8 +102,11 @@
 - [Radio Garden](http://radio.garden/) - Explore live radio rotating the globe.
 - [8-Bit Cities](http://8bitcity.com/) - City maps in the style of 1980s video games.
 - [OpenPianosMap](https://www.mapcontrib.xyz/t/e5c83c-OpenPianosMap) - Open source map of accessible pianos.
+- [Roam Radio](https://roamradios.com/radio-map) - Find and play live radio stations on an interactive world globe.
 
 ## Other
+
+- [KoreAves](https://koreaves.com/gis/) - Explore source-linked bird occurrence evidence by species and administrative region in South Korea (not a range or population map).
 - [Map1.eu](http://beta.map1.eu) - All-purpose map of the whole Europe in quality close to the printed map's standard.
 - [OpenCampingMap](https://opencampingmap.org/) - Global map of campgrounds based on data from OSM.
 - [McBroken](https://mcbroken.com) - Broken McDonald's ice cream machines in the USA.
@@ -113,8 +118,9 @@
 - [Map Stack by Stamen](http://mapstack.stamen.com) - Free and easy map design instrument.
 - [Pinball Map](https://www.pinballmap.com/map) - Open source crowdsourced worldwide map of public pinball machines.
 - [Mapped Chronicles](https://mappedchronicles.com/) - Real places behind books, films, games, journeys and myths, mapped stop by stop with sources and how exact each place is.
+- [Flock Locations](https://flocklocations.com/) - A public map of Flock Safety and ALPR camera locations.
+- [Pumperly](https://pumperly.com/) - Open source map of fuel prices and EV chargers, with a route planner that lists the stations along the way.
 
 ## Contribute
 
 Contributions welcome! Read [contribution guidelines](contributing.md).
-
