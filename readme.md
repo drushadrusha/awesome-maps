@@ -120,6 +120,7 @@
 - [Mapped Chronicles](https://mappedchronicles.com/) - Real places behind books, films, games, journeys and myths, mapped stop by stop with sources and how exact each place is.
 - [Flock Locations](https://flocklocations.com/) - A public map of Flock Safety and ALPR camera locations.
 - [Pumperly](https://pumperly.com/) - Open source map of fuel prices and EV chargers, with a route planner that lists the stations along the way.
+- [CountyMapFinder](https://countymapfinder.com/) - Interactive US county, parish, borough, and ZIP code lookup map built on 2024 Census boundaries with free SVG, PNG, and PDF exports.
 
 ## Contribute
 
