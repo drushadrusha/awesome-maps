@@ -97,6 +97,7 @@
 - [Bitcoin Mining Map](https://cbeci.org/mining_map) - Geographic distribution of global Bitcoin hashrate.
 - [Bitnodes](https://bitnodes.io) - Map of reachable nodes of Bitcoin.
 - [Etherium Nodes Map](https://matallo.carto.com/builder/e70677d5-1111-40a8-9e19-f27da227a55c/embed) - Etherium nodes on world map.
+- [XNOHub](https://xnohub.com) - Live 3D globe of the Nano (XNO) network: representative nodes, their voting weight and transactions as they happen.
 
 ## Art
 - [Radio Garden](http://radio.garden/) - Explore live radio rotating the globe.
