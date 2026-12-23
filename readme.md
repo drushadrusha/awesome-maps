@@ -103,6 +103,7 @@
 - [8-Bit Cities](http://8bitcity.com/) - City maps in the style of 1980s video games.
 - [OpenPianosMap](https://www.mapcontrib.xyz/t/e5c83c-OpenPianosMap) - Open source map of accessible pianos.
 - [Roam Radio](https://roamradios.com/radio-map) - Find and play live radio stations on an interactive world globe.
+- [Snowfield](https://yorben.me/snowfield/) - Snow-covered world map that everybody draws on together, live.
 
 ## Other
 
