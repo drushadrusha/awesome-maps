@@ -109,6 +109,7 @@
 - [KoreAves](https://koreaves.com/gis/) - Explore source-linked bird occurrence evidence by species and administrative region in South Korea (not a range or population map).
 - [Map1.eu](http://beta.map1.eu) - All-purpose map of the whole Europe in quality close to the printed map's standard.
 - [OpenCampingMap](https://opencampingmap.org/) - Global map of campgrounds based on data from OSM.
+- [Slopie](https://slopie.app/map) - 3D map of the world's ski resorts, with every run and lift from OSM on the real terrain.
 - [McBroken](https://mcbroken.com) - Broken McDonald's ice cream machines in the USA.
 - [Hoodmaps](https://hoodmaps.com/) - Crowdsourced map to navigate cities based on hipsters, tourists, rich, normies, suits and uni areas.
 - [Strava Heatmap](https://www.strava.com/heatmap) - Heatmap based on activity of Strava users.
