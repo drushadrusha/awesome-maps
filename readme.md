@@ -41,6 +41,7 @@
 - [Pilothub.ru Airmap](https://pilothub.ru/airmap) - Restricted airspace for drones `russian`.
 - [Safe Airspace](https://safeairspace.net/) - Conflict Zone & Risk Database.
 - [SkyVector](https://skyvector.com/) - Aeronautical charts.
+- [AirportPocket](https://airportpocket.com/) - Illustrated miniature airports with live planes landing, taxiing and taking off.
 
 ## Railway
 
