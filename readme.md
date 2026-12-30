@@ -120,6 +120,7 @@
 - [Mapped Chronicles](https://mappedchronicles.com/) - Real places behind books, films, games, journeys and myths, mapped stop by stop with sources and how exact each place is.
 - [Flock Locations](https://flocklocations.com/) - A public map of Flock Safety and ALPR camera locations.
 - [Pumperly](https://pumperly.com/) - Open source map of fuel prices and EV chargers, with a route planner that lists the stations along the way.
+- [Current Location](https://current-location.com/) - Geotagged Flickr and Wikimedia Commons photos, iNaturalist observations and Wikipedia landmarks near any place, on an OpenStreetMap map.
 
 ## Contribute
 
