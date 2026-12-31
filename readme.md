@@ -120,6 +120,7 @@
 - [Mapped Chronicles](https://mappedchronicles.com/) - Real places behind books, films, games, journeys and myths, mapped stop by stop with sources and how exact each place is.
 - [Flock Locations](https://flocklocations.com/) - A public map of Flock Safety and ALPR camera locations.
 - [Pumperly](https://pumperly.com/) - Open source map of fuel prices and EV chargers, with a route planner that lists the stations along the way.
+- [Atlas Anatolia](https://atlasanatolia.com/) - Interactive archaeological atlas of 310 excavated ancient sites across 67 countries with regional maps, timelines, and free CC BY-SA 4.0 GeoJSON/CSV downloads.
 
 ## Contribute
 
